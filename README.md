@@ -1,69 +1,101 @@
-# 👨‍💻 ¡Hola! Soy soyjuandev
+<!-- =============================== -->
+<!--       SOYJUANDEV PROFILE        -->
+<!--       FUTURISTIC BLUE           -->
+<!-- =============================== -->
 
-### Frontend Developer | Construyendo experiencias web modernas
+<div align="center">
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00AFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Apasionado+por+la+tecnolog%C3%ADa;Transformando+ideas+en+experiencias+web](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00AFFF\&center=true\&vCenter=true\&width=600\&lines=Frontend+Developer;Apasionado+por+la+tecnolog%C3%ADa;Transformando+ideas+en+experiencias+web)" alt="Typing SVG" /> \</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050B19,50:0066FF,100:00C6FF&height=180&section=header&text=%3Csoyjuandev%2F%3E&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=FRONTEND%20DEVELOPER&descAlignY=65&descSize=17" />
 
----
+<br/>
 
-## 🚀 Sobre mí
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Building+modern+web+experiences;Turning+ideas+into+reality;Always+learning%2C+always+building" alt="Typing SVG" />
 
-Soy desarrollador Frontend apasionado por crear interfaces web modernas, funcionales y atractivas.
+<br/>
 
-- 💻 Me gusta construir experiencias digitales.
-- 🎨 Interesado en el diseño y desarrollo web.
-- 🌱 Siempre aprendiendo nuevas tecnologías.
-- ⚡ Enfocado en mejorar mis habilidades como desarrollador.
-- 🎯 Mi objetivo es crear proyectos que aporten valor.
+<img src="https://img.shields.io/badge/STATUS-ONLINE-0066FF?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/FOCUS-FRONTEND-008CFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LOCATION-COLOMBIA-00AFFF?style=for-the-badge" />
 
----
-
-## 🛠️ Tecnologías y herramientas
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,php,nodejs,git,github&theme=dark](https://skillicons.dev/icons?i=html,css,js,bootstrap,php,nodejs,git,github\&theme=dark)" alt="Tecnologías y herramientas" /> \</p>
+</div>
 
 ---
 
-## 📂 Proyectos destacados
+## `01` // ABOUT ME
 
-Aquí encontrarás proyectos en los que pongo en práctica mis conocimientos de desarrollo web.
+```javascript
+const developer = {
+  name: "soyjuandev",
+  role: "Frontend Developer",
+  location: "Colombia",
+  passion: "Building digital experiences",
+  interests: [
+    "Web Development",
+    "Modern UI Design",
+    "Responsive Interfaces",
+    "Technology"
+  ],
+  mindset: "Build. Learn. Improve. Repeat."
+};
+```
 
-- 🌐 Aplicaciones web.
-- 🎨 Interfaces modernas y responsivas.
-- ⚙️ Proyectos con JavaScript y PHP.
-- 🚀 Experimentos y nuevas ideas.
+- 💻 Passionate about creating modern web interfaces.
+- 🎨 Interested in clean design and user experiences.
+- 🌱 Constantly learning and improving my skills.
+- ⚡ Focused on writing functional and organized code.
+- 🚀 Always looking for new challenges and opportunities.
 
 ---
 
-## 📚 Actualmente aprendiendo
+## `02` // TECH STACK
 
-- JavaScript avanzado.
-- Desarrollo de interfaces responsivas.
-- PHP y desarrollo backend.
+<div align="center">
+
+### FRONTEND
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Frontend technologies" />
+
+### BACKEND & TOOLS
+
+<img src="https://skillicons.dev/icons?i=nodejs,php,git,github,vscode&theme=dark" alt="Development tools" />
+
+</div>
+
+---
+
+## `03` // FEATURED PROJECTS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-WEB_APPLICATIONS-0066FF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/02-RESPONSIVE_UI-008CFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/03-JAVASCRIPT_PROJECTS-00AFFF?style=for-the-badge" />
+
+</div>
+
+I enjoy building projects that combine functionality, modern design and a great user experience.
+
+- 🌐 Web applications.
+- 🎨 Modern and responsive interfaces.
+- ⚙️ Interactive experiences with JavaScript.
+- 🚀 Experiments and new ideas.
+
+---
+
+## `04` // CURRENTLY LEARNING
+
+- JavaScript advanced concepts.
+- Responsive web development.
+- PHP and backend development.
 - Node.js.
-- Buenas prácticas de desarrollo.
-- Nuevas herramientas del ecosistema web.
+- Clean code and development best practices.
 
 ---
 
-## 🎯 Mi filosofía
+## `05` // DEVELOPER MINDSET
 
-> \<span style="color:#00AFFF">Build. Learn. Improve. Repeat.\</span>
+<div align="center">
 
-Creo que cada proyecto es una oportunidad para aprender, experimentar y mejorar.
+### `BUILD. LEARN. IMPROVE. REPEAT.`
 
----
-
-## 🤝 Conectemos
-
-\<p align="center">   \<a href="[https://github.com/soyjuandev](https://github.com/soyjuandev)">     \<img src="[https://img.shields.io/badge/GitHub-soyjuandev-0066FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-soyjuandev-0066FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
-
----
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:008CFF,100:00C6FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0066FF,50:008CFF,100:00C6FF\&height=120\&section=footer)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; \<b>© soyjuandev | Frontend Developer\</b>
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=4000&pause=1500&color=008CFF&center=true&vCenter=true&width=450&lines=Code+with+purpose.;Design+with+passion.;Improve+every+day." alt="
