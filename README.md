@@ -65,7 +65,28 @@ Me apasiona convertir ideas en soluciones digitales que combinen funcionalidad, 
 
 ---
 
-## 04 // SIEMPRE APRENDIENDO
+## 04 // PROYECTOS
+
+<div align="center">
+
+<a href="https://github.com/soyjuandev/sistema-entrenador">
+<img src="https://raw.githubusercontent.com/soyjuandev/sistema-entrenador/main/imagenes/portada.png" width="100%" alt="Sistema Entrenador: panel de administración y panel del cliente en el celular"/>
+</a>
+
+### [Sistema Entrenador](https://github.com/soyjuandev/sistema-entrenador)
+
+</div>
+
+Página web completa para entrenadores personales, con un solo panel para manejarlo todo.
+
+- Tienda de planes, ebooks y cursos en video.
+- Rutinas, nutrición y progreso de cada cliente.
+- Agenda de citas y mensajes.
+- Hecho con PHP, MySQL, JavaScript y CSS, sin librerías externas.
+
+---
+
+## 05 // SIEMPRE APRENDIENDO
 
 Actualmente estoy enfocado en seguir fortaleciendo mis conocimientos en:
 
@@ -79,7 +100,7 @@ Mi filosofía es sencilla: nunca dejar de aprender y siempre buscar una mejor ma
 
 ---
 
-## 05 // MI MENTALIDAD
+## 06 // MI MENTALIDAD
 
 <div align="center">
 
@@ -99,7 +120,7 @@ No necesito saberlo todo para comenzar. Necesito tener la determinación de apre
 
 ---
 
-## 06 // CONECTEMOS
+## 07 // CONECTEMOS
 
 <div align="center">
 
