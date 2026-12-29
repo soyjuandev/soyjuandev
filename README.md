@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B19,50:0066FF,100:00C6FF&height=200&section=header&text=soyjuandev&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=DESARROLLADOR%20FRONTEND&descAlignY=65&descSize=19" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
 
@@ -84,7 +84,7 @@ Mi filosofía es sencilla: nunca dejar de aprender y siempre buscar una mejor ma
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1600&color=00C6FF&center=true&vCenter=true&width=500&lines=Suena+en+grande.+Comienza+hoy.;Aprende.+Practica.+Evoluciona.;Los+errores+tambien+son+aprendizaje.;Nunca+dejes+de+construir." alt="Frases motivadoras"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1600&color=00C6FF&center=true&vCenter=true&width=500&lines=Suena+en+grande.+Comienza+hoy.;Aprende.+Practica.+Evoluciona.;Los+errores+tambien+son+aprendizaje.;Nunca+dejes+de+construir" alt="Frases motivadoras"/>
 
 </div>
 
@@ -103,7 +103,7 @@ No necesito saberlo todo para comenzar. Necesito tener la determinación de apre
 <br/>
 
 <a href="https://github.com/soyjuandev">
-<img src="https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Visita mi GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Visita mi GitHub"/>
 </a>
 
 <br/><br/>
