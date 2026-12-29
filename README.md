@@ -6,7 +6,15 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=00C6FF&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+experiencias+digitales;Aprendiendo+hoy%2C+construyendo+el+manana;Pasión+por+la+tecnologia+y+el+codigo;Cada+dia+es+una+nueva+oportunidad" alt="Presentación animada"/>
 
+<br/><br/>
 
+<img src="https://img.shields.io/badge/CREATIVIDAD-ACTIVA-0066FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MENTALIDAD-CRECIMIENTO-008CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/UBICACION-COLOMBIA-00AFFF?style=for-the-badge"/>
+
+</div>
+
+---
 
 ## 01 // SOBRE MÍ
 
