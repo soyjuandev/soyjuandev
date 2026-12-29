@@ -1,22 +1,22 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
+\<img src="./assets/header.svg" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
 
-<br/>
+\<br/>
 
-<h3 align="center">Transformando ideas en experiencias digitales</h3>
+\<h3 align="center">Transformando ideas en experiencias digitales\</h3>
 
-<p align="center">
-  Aprendiendo hoy · Construyendo el mañana · Evolucionando cada día
-</p>
+\<p align="center">
+Aprendiendo hoy · Construyendo el mañana · Evolucionando cada día
+\</p>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/CREATIVIDAD-ACTIVA-0066FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MENTALIDAD-CRECIMIENTO-008CFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/UBICACION-COLOMBIA-00AFFF?style=for-the-badge"/>
+\<img src="[https://img.shields.io/badge/CREATIVIDAD-ACTIVA-0066FF?style=for-the-badge](https://img.shields.io/badge/CREATIVIDAD-ACTIVA-0066FF?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/MENTALIDAD-CRECIMIENTO-008CFF?style=for-the-badge](https://img.shields.io/badge/MENTALIDAD-CRECIMIENTO-008CFF?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/UBICACION-COLOMBIA-00AFFF?style=for-the-badge](https://img.shields.io/badge/UBICACION-COLOMBIA-00AFFF?style=for-the-badge)"/>
 
-</div>
+\</div>
 
 ---
 
@@ -38,19 +38,19 @@ Creo que cada línea de código representa una oportunidad para aprender, crecer
 
 ## 02 // TECNOLOGÍAS Y HERRAMIENTAS
 
-<div align="center">
+\<div align="center">
 
 **DESARROLLO FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="HTML CSS JavaScript Bootstrap"/>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,js,bootstrap\&theme=dark)" alt="HTML CSS JavaScript Bootstrap"/>
 
-<br/><br/>
+\<br/>\<br/>
 
 **BACKEND Y HERRAMIENTAS**
 
-<img src="https://skillicons.dev/icons?i=nodejs,php,git,github,vscode&theme=dark" alt="Node.js PHP Git GitHub VS Code"/>
+\<img src="[https://skillicons.dev/icons?i=nodejs,php,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=nodejs,php,git,github,vscode\&theme=dark)" alt="Node.js PHP Git GitHub VS Code"/>
 
-</div>
+\</div>
 
 ---
 
@@ -82,20 +82,48 @@ Mi filosofía es sencilla: nunca dejar de aprender y siempre buscar una mejor ma
 
 ## 05 // MI MENTALIDAD
 
-<div align="center">
+\<div align="center">
 
 ### "El éxito no se construye de un día para otro, se construye con constancia."
 
-<br/>
+\<br/>
 
-<h3>SUENA EN GRANDE. COMIENZA HOY.</h3>
+**SUENA EN GRANDE. COMIENZA HOY.**
 
-<p>
-  <strong>APRENDE · PRACTICA · EVOLUCIONA · CONSTRUYE</strong>
-</p>
+**APRENDE · PRACTICA · EVOLUCIONA · CONSTRUYE**
 
-</div>
+\</div>
 
 No necesito saberlo todo para comenzar. Necesito tener la determinación de aprender, la disciplina para continuar y la pasión para seguir creando.
 
-**Mi objetivo es crecer como desarrollador, construir
+**Mi objetivo es crecer como desarrollador, construir proyectos de calidad y demostrar que con dedicación y constancia las ideas pueden convertirse en realidad.**
+
+---
+
+## 06 // CONECTEMOS
+
+\<div align="center">
+
+¿Te apasiona la tecnología tanto como a mí? ¡Conectemos y sigamos construyendo juntos!
+
+\<br/>\<br/>
+
+\<a href="[https://github.com/soyjuandev](https://github.com/soyjuandev)"> \<img src="[https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge\&logo=github\&logoColor=white)" alt="Visita mi GitHub"/> \</a>
+
+\<br/>\<br/>
+
+Gracias por visitar mi perfil. Cada proyecto es un nuevo comienzo y cada desafío una oportunidad para mejorar.
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0066FF,100:050B19&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C6FF,50:0066FF,100:050B19\&height=120\&section=footer)" width="100%" alt="Pie de página azul"/>
+
+**© soyjuandev | Desarrollador Frontend**
+
+\<sub>CREAR · APRENDER · MEJORAR · EVOLUCIONAR\</sub>
+
+\</div>
