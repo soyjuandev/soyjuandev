@@ -1,10 +1,14 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B19,50:0066FF,100:00C6FF&height=200&section=header&text=soyjuandev&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=DESARROLLADOR%20FRONTEND&descAlignY=65&descSize=19" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
+<img src="./assets/header.svg" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=00C6FF&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+experiencias+digitales;Aprendiendo+hoy%2C+construyendo+el+manana;Pasión+por+la+tecnologia+y+el+codigo;Cada+dia+es+una+nueva+oportunidad" alt="Presentación animada"/>
+<h3 align="center">Transformando ideas en experiencias digitales</h3>
+
+<p align="center">
+  Aprendiendo hoy · Construyendo el mañana · Evolucionando cada día
+</p>
 
 <br/><br/>
 
@@ -84,42 +88,14 @@ Mi filosofía es sencilla: nunca dejar de aprender y siempre buscar una mejor ma
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1600&color=00C6FF&center=true&vCenter=true&width=500&lines=Suena+en+grande.+Comienza+hoy.;Aprende.+Practica.+Evoluciona.;Los+errores+tambien+son+aprendizaje.;Nunca+dejes+de+construir" alt="Frases motivadoras"/>
+<h3>SUENA EN GRANDE. COMIENZA HOY.</h3>
+
+<p>
+  <strong>APRENDE · PRACTICA · EVOLUCIONA · CONSTRUYE</strong>
+</p>
 
 </div>
 
 No necesito saberlo todo para comenzar. Necesito tener la determinación de aprender, la disciplina para continuar y la pasión para seguir creando.
 
-**Mi objetivo es crecer como desarrollador, construir proyectos de calidad y demostrar que con dedicación y constancia las ideas pueden convertirse en realidad.**
-
----
-
-## 06 // CONECTEMOS
-
-<div align="center">
-
-¿Te apasiona la tecnología tanto como a mí? ¡Conectemos y sigamos construyendo juntos!
-
-<br/>
-
-<a href="https://github.com/soyjuandev">
-  <img src="https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Visita mi GitHub"/>
-</a>
-
-<br/><br/>
-
-Gracias por visitar mi perfil. Cada proyecto es un nuevo comienzo y cada desafío una oportunidad para mejorar.
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0066FF,100:050B19&height=120&section=footer" width="100%" alt="Pie de página azul"/>
-
-**© soyjuandev | Desarrollador Frontend**
-
-<sub>CREAR · APRENDER · MEJORAR · EVOLUCIONAR</sub>
-
-</div>
+**Mi objetivo es crecer como desarrollador, construir
