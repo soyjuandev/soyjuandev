@@ -1,110 +1,114 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B19,50:0066FF,100:00C6FF&height=190&section=header&text=soyjuandev&fontSize=55&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=DESARROLLADOR%20FRONTEND&descAlignY=65&descSize=18" width="100%" alt="Banner soyjuandev"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+experiencias+digitales;Aprendiendo+hoy%2C+construyendo+el+ma%C3%B1ana;Pasión+por+el+código+y+visión+de+futuro;Cada+l%C3%ADnea+de+c%C3%B3digo+es+una+nueva+oportunidad" alt="Presentación animada"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B19,50:0066FF,100:00C6FF&height=200&section=header&text=soyjuandev&fontSize=65&fontColor=FFFFFF&fontAlignY=40&desc=DESARROLLADOR%20FRONTEND&descAlignY=65&descSize=19" width="100%" alt="soyjuandev - Desarrollador Frontend"/>
 
 <br/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1500&color=00C6FF&center=true&vCenter=true&width=600&lines=Transformando+ideas+en+experiencias+digitales;Aprendiendo+hoy%2C+construyendo+el+manana;Pasión+por+la+tecnologia+y+el+codigo;Cada+dia+es+una+nueva+oportunidad" alt="Presentación animada"/>
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/CREATIVIDAD-ACTIVA-0066FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MENTALIDAD-CRECIMIENTO-008CFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/UBICACIÓN-COLOMBIA-00AFFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/UBICACION-COLOMBIA-00AFFF?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## 01 // SOBRE MÍ
 
-¡Hola! Soy **soyjuandev**, desarrollador Frontend apasionado por la tecnología, la creatividad y la construcción de experiencias digitales.
+¡Hola! Soy **soyjuandev**, desarrollador Frontend apasionado por la tecnología, el diseño y la creación de experiencias digitales.
 
-Creo que programar es mucho más que escribir código: es transformar ideas en soluciones, resolver problemas y crear cosas que puedan marcar la diferencia.
+Me encanta transformar ideas en proyectos reales, explorar nuevas herramientas y encontrar soluciones a través de la programación.
 
-Me gusta aprender, experimentar y enfrentar nuevos desafíos que me permitan crecer tanto personal como profesionalmente.
+Creo que cada línea de código representa una oportunidad para aprender, crecer y acercarme a mis objetivos.
 
-- 💻 Construyendo experiencias web modernas e interactivas.
-- 🎨 Apasionado por el diseño y las interfaces intuitivas.
-- 🌱 Siempre aprendiendo y explorando nuevas tecnologías.
-- ⚡ Transformando desafíos en oportunidades de aprendizaje.
-- 🚀 Trabajando cada día para convertirme en un mejor desarrollador.
+- Desarrollo interfaces web modernas y atractivas.
+- Me interesa crear experiencias intuitivas y funcionales.
+- Disfruto aprender nuevas tecnologías.
+- Me esfuerzo por mejorar mis habilidades cada día.
+- Busco nuevos desafíos que me permitan crecer profesionalmente.
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## 02 // TECNOLOGÍAS Y HERRAMIENTAS
 
 <div align="center">
 
 **DESARROLLO FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="HTML, CSS, JavaScript y Bootstrap"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="HTML CSS JavaScript Bootstrap"/>
 
 <br/><br/>
 
 **BACKEND Y HERRAMIENTAS**
 
-<img src="https://skillicons.dev/icons?i=nodejs,php,git,github,vscode&theme=dark" alt="Node.js, PHP, Git, GitHub y VS Code"/>
+<img src="https://skillicons.dev/icons?i=nodejs,php,git,github,vscode&theme=dark" alt="Node.js PHP Git GitHub VS Code"/>
 
 </div>
 
 ---
 
-## 🚀 Lo que me apasiona construir
+## 03 // LO QUE ME GUSTA CONSTRUIR
 
-Disfruto convertir ideas en realidad mediante código y crear experiencias digitales que sean útiles, funcionales y visualmente atractivas.
+Me apasiona convertir ideas en soluciones digitales que combinen funcionalidad, creatividad y diseño.
 
-- 🌐 Aplicaciones web modernas.
-- 🎨 Interfaces creativas y adaptables.
-- ⚙️ Experiencias interactivas con JavaScript.
-- 💡 Proyectos que desafían mi creatividad.
-- 🔥 Soluciones que convierten ideas en realidad.
+- Aplicaciones web modernas.
+- Interfaces adaptables a diferentes dispositivos.
+- Experiencias interactivas con JavaScript.
+- Proyectos creativos y desafiantes.
+- Soluciones que aporten valor a las personas.
 
 ---
 
-## 📚 Mi camino de aprendizaje
+## 04 // SIEMPRE APRENDIENDO
 
-El crecimiento es parte del proceso. Cada proyecto, error y desafío me enseña algo nuevo.
+Actualmente estoy enfocado en seguir fortaleciendo mis conocimientos en:
 
-Actualmente estoy enfocado en:
-
-- JavaScript y conceptos avanzados de programación.
-- Desarrollo web adaptable (Responsive Design).
+- JavaScript y programación avanzada.
+- Diseño web adaptable.
 - PHP y desarrollo backend.
 - Node.js.
 - Buenas prácticas y código limpio.
 
+Mi filosofía es sencilla: nunca dejar de aprender y siempre buscar una mejor manera de hacer las cosas.
+
 ---
 
-## 💡 Mi filosofía
+## 05 // MI MENTALIDAD
 
 <div align="center">
 
-### «Las grandes cosas se construyen una línea de código a la vez».
+### "El éxito no se construye de un día para otro, se construye con constancia."
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1300&color=00AFFF&center=true&vCenter=true&width=500&lines=Sueña+en+grande.+Comienza+pequeño.;Aprende+algo+nuevo+cada+día.;Nunca+dejes+de+crear.;Tu+futuro+se+construye+con+cada+l%C3%ADnea+de+c%C3%B3digo." alt="Frases motivadoras"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=4000&pause=1600&color=00C6FF&center=true&vCenter=true&width=500&lines=Suena+en+grande.+Comienza+hoy.;Aprende.+Practica.+Evoluciona.;Los+errores+tambien+son+aprendizaje.;Nunca+dejes+de+construir." alt="Frases motivadoras"/>
 
 </div>
 
-No se trata de ser perfecto desde el principio, sino de tener la disciplina para aprender, la curiosidad para explorar y la determinación para seguir mejorando.
+No necesito saberlo todo para comenzar. Necesito tener la determinación de aprender, la disciplina para continuar y la pasión para seguir creando.
 
-**Mi objetivo es sencillo: aprender más, crear cosas mejores y nunca dejar de crecer.**
+**Mi objetivo es crecer como desarrollador, construir proyectos de calidad y demostrar que con dedicación y constancia las ideas pueden convertirse en realidad.**
 
 ---
 
-## 🤝 Conectemos
+## 06 // CONECTEMOS
 
 <div align="center">
 
-Si compartes la pasión por la tecnología, la creatividad y la innovación, ¡conectemos!
+¿Te apasiona la tecnología tanto como a mí? ¡Conectemos y sigamos construyendo juntos!
+
+<br/>
 
 <a href="https://github.com/soyjuandev">
-<img src="https://img.shields.io/badge/GitHub-Visita_mi_perfil-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Mi perfil de GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-SOYJUANDEV-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Visita mi GitHub"/>
 </a>
 
 <br/><br/>
 
-<sub>¡Gracias por visitar mi perfil! Sigue aprendiendo, sigue creando y nunca dejes de avanzar. 🚀</sub>
+Gracias por visitar mi perfil. Cada proyecto es un nuevo comienzo y cada desafío una oportunidad para mejorar.
 
 </div>
 
@@ -116,6 +120,6 @@ Si compartes la pasión por la tecnología, la creatividad y la innovación, ¡c
 
 **© soyjuandev | Desarrollador Frontend**
 
-<sub>CREAR. APRENDER. MEJORAR. REPETIR.</sub>
+<sub>CREAR · APRENDER · MEJORAR · EVOLUCIONAR</sub>
 
 </div>
